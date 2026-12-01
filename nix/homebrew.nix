@@ -71,6 +71,7 @@
     ];
 
     casks = [
+      "1password-cli"
       "agentsview"
       "ghostty"
       "raycast"
