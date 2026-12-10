@@ -1,5 +1,5 @@
 # User-level config (home-manager): dotfile symlinks and home directory setup.
-{ config, lib, pkgs, dotfiles, ... }:
+{ config, lib, pkgs, dotfiles, patchmill, ... }:
 let
   # Link straight to the checkout rather than a read-only store copy, so tools
   # that write to their config (e.g. lazy-lock.json) keep working.
@@ -14,6 +14,9 @@ in
     # Pi's launcher runs `#!/usr/bin/env node`, so it needs a global node.
     # Project devenvs and mise still come first on PATH.
     nodejs_24
+    # Its test suite kills a process group, which the macOS build sandbox
+    # forbids (kill EPERM), so skip the checks.
+    (patchmill.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs { doCheck = false; })
     tmuxinator # global command; the projects it launches are in config/tmuxinator
   ];
 

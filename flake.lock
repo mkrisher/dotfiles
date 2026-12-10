@@ -57,11 +57,32 @@
         "type": "github"
       }
     },
+    "patchmill": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796812964,
+        "narHash": "sha256-0a6VkekiJYgz+QcZMCDYQA4YipMHU1cKWxvMv68ITRM=",
+        "owner": "rochecompaan",
+        "repo": "patchmill",
+        "rev": "9403b30c26e3f45ac17a30986387d5c883a7e34f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rochecompaan",
+        "repo": "patchmill",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "patchmill": "patchmill"
       }
     }
   },
