@@ -9,9 +9,12 @@
 
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+
+    patchmill.url = "github:rochecompaan/patchmill";
+    patchmill.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = { nix-darwin, home-manager, ... }:
+  outputs = { nix-darwin, home-manager, patchmill, ... }:
     let
       user = "mkrisher";
       # Absolute path to this checkout. Dotfiles are symlinked here (not copied
@@ -32,7 +35,7 @@
             home-manager.useUserPackages = true;
             # Existing files at link targets get renamed instead of failing.
             home-manager.backupFileExtension = "pre-nix";
-            home-manager.extraSpecialArgs = { inherit user dotfiles; };
+            home-manager.extraSpecialArgs = { inherit user dotfiles patchmill; };
             home-manager.users.${user} = import ./nix/home.nix;
           }
         ];
