@@ -103,3 +103,6 @@ if [[ -n "$REX_RUN" ]]; then
   zle -N _rex_run_once
   add-zle-hook-widget zle-line-init _rex_run_once
 fi
+
+# 1password
+export OP_BIOMETRIC_UNLOCK_ENABLED=true
