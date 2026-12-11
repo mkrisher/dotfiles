@@ -59,6 +59,7 @@ in
     "zellij/config.kdl".source = link "config/zellij/config.kdl";
     "starship.toml".source = link "starship.toml";
     "git/ignore".source = link "config/git/ignore";
+    "git/sixfeetup.gitconfig".source = link "config/git/sixfeetup.gitconfig";
     "gh/config.yml".source = link "config/gh/config.yml";
     "ghostty/config".source = link "config/ghostty/config";
   };
