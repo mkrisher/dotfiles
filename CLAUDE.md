@@ -83,7 +83,7 @@ dotfiles/
 │   │   ├── lua/plugins/        # Plugin configurations
 │   │   │   ├── claude.lua      # Claude Code integration
 │   │   │   ├── colorscheme.lua # GitHub Colorblind theme
-│   │   │   ├── goose.lua       # Goose AI plugin
+│   │   │   ├── markdown.lua    # render-markdown off by default
 │   │   │   └── lsp_lines.lua   # LSP diagnostics
 │   │   └── snippets/           # Code snippets (ruby, rails, rspec)
 │   ├── git/
@@ -136,7 +136,6 @@ From `config/nvim/lazyvim.json`:
 |--------|---------|--------------|
 | claudecode.nvim | Claude AI integration | `<leader>a*` prefix |
 | github-nvim-theme | GitHub Colorblind colorscheme | - |
-| goose.nvim | AI code generation | - |
 | lsp_lines.nvim | Enhanced LSP diagnostics | - |
 
 ### Key Settings
