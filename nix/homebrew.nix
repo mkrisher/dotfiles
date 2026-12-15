@@ -71,6 +71,7 @@
     ];
 
     casks = [
+      "hiddenbar"
       "1password-cli"
       "agentsview"
       "ghostty"
