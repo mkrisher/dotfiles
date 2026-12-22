@@ -18,7 +18,6 @@
     };
 
     taps = [
-      "CruelAddict/tap"
       "kevengoncalves/tap"
       "st0012/cctop"
     ];
@@ -28,6 +27,7 @@
     # zlib, tcl-tk, libgit2) are dropped; brew installs them as needed.
     brews = [
       "astro"
+      "atuin"
       "awscli"
       "bat"
       "bottom"
@@ -57,7 +57,6 @@
         restart_service = "changed";
       }
       "redis"
-      "CruelAddict/tap/resh"
       "ripgrep"
       "ruby-build"
       "starship"

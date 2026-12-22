@@ -39,6 +39,9 @@ bindkey "^[e" end-of-line
 
 eval "$(zoxide init zsh)"
 
+# shell history search (Ctrl+R, Up arrow)
+if command -v atuin >/dev/null; then eval "$(atuin init zsh)"; fi
+
 eval "$(ssh-agent -s)"
 
 # puts tailwind ahead of rbenv shim
