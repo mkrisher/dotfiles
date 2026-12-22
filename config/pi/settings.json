@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.11.0",
   "theme": "github-dark-colorblind",
   "terminal": {
     "showImages": false
@@ -12,6 +12,9 @@
     "https://github.com/maxpaulus43/pi-rex-shell",
     "npm:@victor-software-house/pi-curated-themes",
     "npm:pi-jefferson"
+  ],
+  "skills": [
+    "~/.claude/skills/pr-review-loop"
   ],
   "enabledModels": [
     "anthropic/claude-haiku-4-5",
@@ -41,7 +44,9 @@
   "extensionChangelogVersions": {
     "{\"source\":\"https://github.com/JohnWJ-co/pi-rex-agents\",\"scope\":\"user\"}": "0.5.7"
   },
-  "defaultTools": ["+codemode"],
+  "defaultTools": [
+    "+codemode"
+  ],
   "defaultProvider": "pi-claude",
   "defaultModel": "claude-opus-5-5"
 }
